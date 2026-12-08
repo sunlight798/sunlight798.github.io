@@ -23,7 +23,7 @@ I am currently studying under <a href='https://cs.bit.edu.cn/szdw/jsml/bssds/994
 - *2023.09* Second Prize of Academic Scholarship of Beijing Institute of Technology
 
 # 📖 Educations
-- *2026.09 – Present*, Beijing Institute of Technology, graduate student, Beijing
+- *2026.09 – Present*, Beijing Institute of Technology, School of Computer Science and Technology, graduate student, Beijing
 - *2022.09 – 2026.06*, Beijing Institute of Technology, Xu Teli College, undergraduate studies in Computer Science and Technology, Beijing
 
 # 💬 Invited Talks
